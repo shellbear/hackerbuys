@@ -1,0 +1,1 @@
+{"model": "claude-haiku-5-5", "effort": "low", "adapter": "claude", "prompt_version": "v4-2026-11-04", "batch_size": 2, "usage": {"input_tokens": 3472, "cached_input_tokens": 2749, "output_tokens": 231, "reasoning_output_tokens": 153}, "spent": 0.0, "seconds": 2.6, "attempt": 1, "ids": [50846649, 50850803], "results": []}
